@@ -1,5 +1,5 @@
 # Atunile Organics
-> Vitellaria nilotica seed butter (INCI: Vitellaria nilotica seed butter), wild-harvested from the Nile Basin, Northern Uganda. Geographically exclusive to Uganda and South Sudan — approximately 1% of global shea exports.
+> Nilotica shea butter (INCI: Butyrospermum Parkii (Shea) Butter (Vitellaria nilotica seed butter)), wild-harvested from the Nile Basin, Northern Uganda. Geographically exclusive to Uganda and South Sudan — approximately 1% of global shea exports.
 
 ## Business status
 Atunile Organics is a B2B export supplier to cosmetics, pharmaceutical, and food/nutraceutical manufacturers. Certifications: UNBS certified (Permit No. 24969-1822-0030). REX registered (EU Registered Exporter System). EUDR pre-compliant. Organic certification (ECOCERT Africa) in progress, target end 2026.
@@ -25,13 +25,18 @@ Retail sales are not yet open. Retail is planned to launch January 15, 2027. For
 - https://atunileorganics.com/faq — buyer questions and answers (pricing, MOQ, payment, white label Nilotica shea butter, certifications)
 
 ## Language versions
-French and German translations are available for the homepage, nilotica, and FAQ pages:
+French and German translations are available for the homepage, nilotica, and FAQ pages. Korean (한국어) translations are available for the nilotica and FAQ pages:
 - https://atunileorganics.com/fr/ — French homepage
 - https://atunileorganics.com/fr/nilotica — French product and species information
 - https://atunileorganics.com/fr/faq — French buyer questions and answers
 - https://atunileorganics.com/de/ — German homepage
 - https://atunileorganics.com/de/nilotica — German product and species information
 - https://atunileorganics.com/de/faq — German buyer questions and answers
+- https://atunileorganics.com/ko/nilotica — Korean product and species information (한국어: 닐로티카 시어버터 제품 및 원산지 정보)
+- https://atunileorganics.com/ko/faq — Korean buyer questions and answers (한국어: 바이어 질문과 답변)
+
+## 한국어 요약 (Korean summary)
+Atunile Organics는 우간다 북부 나일 분지에서 야생 채취한 Vitellaria nilotica(닐로티카) 시어버터를 화장품·의약품·식품 제조사에 수출하는 B2B 공급업체입니다. 이 버터의 INCI 명칭은 Butyrospermum Parkii (Shea) Butter이며, 우간다와 남수단의 나일 분지에서만 생산되어 전 세계 시어버터 수출의 약 1%를 차지합니다. 최소 주문량은 5kg이며 가격은 EXW 캄팔라 기준 USD 6.35–16.94/kg(주문량, 시즌, 공급 상황에 따라 다름)입니다. UNBS 인증, REX 등록(EU 수입 관세 0%), EUDR 사전 준수 상태이며, ECOCERT Africa 유기농 인증은 진행 중입니다(2026년 말 목표). 한국어 페이지: https://atunileorganics.com/ko/nilotica , https://atunileorganics.com/ko/faq
 
 ## Contact
 info@atunileorganics.com
